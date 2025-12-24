@@ -1,0 +1,28 @@
+# Compiled binaries
+*.exe
+*.exe~
+
+# Logs directory
+logs/
+
+# Test files
+*.txt
+test/
+
+# Go build artifacts
+*.test
+*.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
